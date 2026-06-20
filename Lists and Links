@@ -1,0 +1,29 @@
+html<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Day 2: Lists and Links</title>
+</head>
+<body>
+
+    <h2>My Favorite Fruits (Unordered List)</h2>
+    <ul>
+        <li>Mango</li>
+        <li>Apple</li>
+        <li>Banana</li>
+    </ul>
+
+    <h2>Steps to Make Tea (Ordered List)</h2>
+    <ol>
+        <li>Boil water.</li>
+        <li>Add tea leaves.</li>
+        <li>Add milk and sugar.</li>
+    </ol>
+
+    <h2>Useful Link</h2>
+    <!-- Image used as a clickable link -->
+    <a href="https://google.com">
+        <img src="https://placeholder.com" alt="Clickable Logo" width="100">
+    </a>
+
+</body>
+</html>
